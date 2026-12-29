@@ -2,6 +2,12 @@
 
 An Android shopping app in Java with its own PHP and MySQL backend. It is a training project: orders are saved, but no payment is taken.
 
+## Screenshots
+
+| Products | Product details | Cart |
+| --- | --- | --- |
+| <img src="docs/products.png" width="240" alt="Product grid with search and favorites"> | <img src="docs/product.png" width="240" alt="Product detail sheet with price and add to cart"> | <img src="docs/cart.png" width="240" alt="Cart with quantities and total"> |
+
 ## Features
 
 - Sign up, sign in, edit profile, delete account
