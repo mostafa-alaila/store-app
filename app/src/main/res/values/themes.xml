@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الألوان تتغير تلقائياً في الوضع الداكن من مجلد values-night -->
+    <style name="Theme.Store" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- الشريط العلوي داكن في الوضعين، لذلك أيقوناته بيضاء دائماً -->
+    <style name="ThemeOverlay.Store.AppBar" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar" />
+
+    <style name="Widget.Store.Field" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox" />
+</resources>
